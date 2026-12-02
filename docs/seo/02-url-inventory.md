@@ -63,7 +63,7 @@ Case variants (for example `/Resume`) return 404, which is correct for a static 
 | `/Benjamin_Mweri_Baya_Resume.pdf` | Resume PDF (download) | `noindex` header (**new**) |
 | `/og-image.png` | Default social image (1200×630) | Image |
 | `/images/work/*.webp` | Case study screenshots, 800 and 1600 pixels wide | Image |
-| `/images/benjamin-baya*.webp` | Portrait, 400 and 720 pixels wide | Image |
+| `/images/benjamin-baya*.webp` | Transparent portrait cutout, 640 and 1080 pixels wide | Image |
 
 Not on this domain: `portfolio-server-kbti.onrender.com` (chatbot API; JSON only, root returns 404) and `/api/contact` (POST-only function). Neither serves HTML pages.
 

@@ -53,17 +53,17 @@ const Hero = () => (
             className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-accent/15 to-transparent"
             aria-hidden="true"
           />
-          {/* Shown at about 57% of the panel width: the portrait fills 94% of a 4:5 panel */}
+          {/* Transparent cutout, full panel width, standing on the panel's bottom edge */}
           <img
             src="/images/benjamin-baya.webp"
-            srcSet="/images/benjamin-baya-400.webp 400w, /images/benjamin-baya.webp 720w"
-            sizes="(min-width: 1024px) 21vw, (min-width: 640px) 254px, 52vw"
-            width="720"
-            height="1494"
+            srcSet="/images/benjamin-baya-640.webp 640w, /images/benjamin-baya.webp 1080w"
+            sizes="(min-width: 1024px) 40vw, (min-width: 640px) 448px, 90vw"
+            width="1080"
+            height="1122"
             alt="Portrait of Benjamin Baya, software engineer and business technology consultant"
             fetchPriority="high"
             decoding="async"
-            className="absolute bottom-0 left-1/2 h-[94%] w-auto max-w-none -translate-x-1/2 object-contain object-bottom"
+            className="absolute bottom-0 left-0 w-full"
           />
 
           {/* Client journey card */}
