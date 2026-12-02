@@ -67,9 +67,11 @@ for (const route of routes) {
   const ogImage = pick(html, /<meta property="og:image" content="([^"]*)"/);
   if (!ogImage) errors.push(`${where}: missing og:image`);
   else {
-    const ogPath = ogImage.startsWith(origin) ? ogImage.slice(origin.length) : null;
+    // A ?v= version string is allowed: it makes LinkedIn and others fetch a changed image again
+    const ogUrl = ogImage.split('?')[0];
+    const ogPath = ogUrl.startsWith(origin) ? ogUrl.slice(origin.length) : null;
     if (ogPath && !exists(ogPath.slice(1))) errors.push(`${where}: og:image ${ogPath} does not exist`);
-    if (!/\.(png|jpe?g)$/i.test(ogImage)) warnings.push(`${where}: og:image is not PNG or JPG (${ogImage})`);
+    if (!/\.(png|jpe?g)$/i.test(ogUrl)) warnings.push(`${where}: og:image is not PNG or JPG (${ogImage})`);
   }
 
   if (!body.trim()) errors.push(`${where}: no prerendered content`);

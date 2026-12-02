@@ -3,7 +3,8 @@ import { CASE_STUDIES, getCaseStudy } from './data/caseStudies';
 import { PILLARS } from './data/services';
 import { CERTIFICATIONS } from './data/profile';
 
-const DEFAULT_OG = `${SITE_URL}/og-image.png`;
+// Bump ?v= whenever og-image.png changes, so LinkedIn and others stop showing their cached copy
+const DEFAULT_OG = `${SITE_URL}/og-image.png?v=2`;
 
 const HOME_TITLE = 'Benjamin Baya | Software Engineer & Technology Consultant';
 const HOME_DESCRIPTION =
