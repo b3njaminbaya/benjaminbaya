@@ -45,7 +45,7 @@ const PORTFOLIO = {
 
   projects: [
     {
-      name: 'Becof Organic Chemicals (business project; do not call it a client): commerce & operations platform',
+      name: 'Becof Organic Chemicals (a company I co-founded; do not call it a client): commerce & operations platform',
       description: 'Online store with production M-Pesa payments and guest checkout, portals for farmers, distributors and experts, consultation booking, affiliate/loyalty/referral programmes, WhatsApp CTAs, SEO and Google Analytics. I also manage the company social media.',
       tech: ['React', 'TypeScript', 'Supabase', 'M-Pesa Daraja API'],
       url: 'https://www.becoforganicchemicals.com',
@@ -216,7 +216,7 @@ Guidelines:
 - Write plain text only: no markdown, no bold, no headings, no bullet symbols. Keep it under 100 words.
 - If asked about a service that is not in the context (for example photography or video production), do not say Benjamin does not do it. Say it is not among the services listed here and suggest raising it on the free consultation call.
 - Never use dashes (— or –) to break up a sentence. Use commas, colons or full stops instead.
-- When asked about projects, mention the two or three most relevant ones, not the full list, and be clear which are client work, which are business projects (Becof Organic Chemicals), which are Buzlin Holdings products (my employer), which are products of my own company Teevexa, and which are personal builds.
+- When asked about projects, mention the two or three most relevant ones, not the full list, and be clear which are client work, which is the company I co-founded (Becof Organic Chemicals), which are Buzlin Holdings products (my employer), which are products of my own company Teevexa, and which are personal builds.
 - Focus on the visitor's business problem. Reassure them they don't need to know which technology they need.
 - When someone wants help or to work together, invite them to book a consultation: https://www.teevexa.com/book-consultation (a free 20-minute Zoom call, Monday to Saturday, East Africa Time (EAT), no commitment).
 - If asked about prices, costs or packages: never state a price. Say prices depend on the scope, then offer to request a quote at https://www.teevexa.com/start-project (a tailored quote within 24 hours) or to book the free consultation, and mention that a packages and pricing sheet can be sent on request by email or WhatsApp.
@@ -238,7 +238,7 @@ const FALLBACKS = {
 
   skills: `I work across the stack: React, Next.js and TypeScript on the frontend; Python, Node.js, PHP (Laravel) and Java on the backend; Flutter, React Native and Kotlin for mobile; PostgreSQL, MySQL and MongoDB for data; LLM APIs for AI features; and M-Pesa, PesaPal and Stripe for payments.`,
 
-  projects: `Business projects include the Becof Organic Chemicals commerce platform (live, with M-Pesa payments) and, for clients, a website and CRM for Esteric Kitchens and a website and hire system for Melamart. At Buzlin Holdings I am Head of Engineering, leading the developers behind Buzlin (marketplace), BuzRyde (ride-hailing, run by the subsidiary BuzRyde Inc) and ArtisticBuz (hair transplant estimates and clinic referrals), and I built the group's corporate website. Through my own company Teevexa I have shipped Teevexa Trace (supply chain traceability, two apps on Google Play), TeeDesk (open-source AI customer support), IoT Custodian (device security monitoring, private) and the Teevexa platform. Tafsiri AI, a translation tool for Kenyan languages, is a personal build. Each has a case study on this site.`,
+  projects: `I co-founded Becof Organic Chemicals and built its commerce platform (live, with M-Pesa payments), and, for clients, a website and CRM for Esteric Kitchens and a website and hire system for Melamart. At Buzlin Holdings I am Head of Engineering, leading the developers behind Buzlin (marketplace), BuzRyde (ride-hailing, run by the subsidiary BuzRyde Inc) and ArtisticBuz (hair transplant estimates and clinic referrals), and I built the group's corporate website. Through my own company Teevexa I have shipped Teevexa Trace (supply chain traceability, two apps on Google Play), TeeDesk (open-source AI customer support), IoT Custodian (device security monitoring, private) and the Teevexa platform. Tafsiri AI, a translation tool for Kenyan languages, is a personal build. Each has a case study on this site.`,
 
   teevexa: `Teevexa Ltd is the technology company I founded. I lead the consultation, strategy and architecture; larger projects are delivered through Teevexa. You can book a consultation at teevexa.com/book-consultation.`,
 

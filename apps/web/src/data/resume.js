@@ -46,7 +46,7 @@ export const RESUME = {
   ],
 
   businessProjects: [
-    { name: 'Becof Organic Chemicals', to: '/work/becof-organic-chemicals', text: 'commerce platform with M-Pesa payments and distributor portals.' },
+    { name: 'Becof Organic Chemicals', to: '/work/becof-organic-chemicals', text: 'co-founded the company and built its commerce platform with M-Pesa payments and distributor portals.' },
     { name: 'Esteric Kitchens & Interior Designs', to: '/work/esteric-kitchens', text: 'marketing website and internal CRM.' },
     { name: 'Melamart Enterprises', to: '/work/melamart-enterprises', text: 'website and equipment-hire management system.' },
     { name: 'Morara Home Furniture', href: 'https://www.morarahomefurniture.com', text: 'online furniture store (co-developed).' },

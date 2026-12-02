@@ -3,7 +3,7 @@
 // so instead of guessing.
 //
 // kind: 'client'   → built for a client business
-//       'business' → platform built for a business that isn't presented as a client
+//       'business' → platform for Becof Organic Chemicals, a company I co-founded
 //       'employer' → product of Buzlin Holdings Inc, where I am Head of Engineering
 //       'teevexa'  → product of Teevexa Ltd, the company I founded
 //       'personal' → self-initiated product build
@@ -38,7 +38,7 @@ export const CASE_STUDIES = [
       'Ongoing social media management and paid campaigns for the business.',
     ],
     role:
-      'Lead developer: architecture, frontend, Supabase backend and serverless functions, M-Pesa integration, SEO and analytics, plus a full bug and UX audit of the platform, closed out item by item. I also manage the company’s social media.',
+      'Co-founder and lead developer. I designed and built the platform myself: architecture, frontend, Supabase backend and serverless functions, M-Pesa integration, SEO and analytics, plus a full bug and UX audit, closed out item by item. I also manage the company’s social media.',
     tech: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase (Postgres, Auth, RLS)', 'Edge Functions', 'M-Pesa Daraja API', 'Google Analytics'],
     outcome:
       'Live at becoforganicchemicals.com, taking real M-Pesa payments. Sales and traffic figures belong to the company and aren’t published here.',
@@ -374,7 +374,7 @@ export const workImage = (name, width) => `/images/work/${name}-${width}.webp`;
 
 export const KIND_LABEL = {
   client: 'Client project',
-  business: 'Business project',
+  business: 'Company I co-founded',
   employer: 'Buzlin Holdings product',
   teevexa: 'Teevexa product',
   personal: 'Personal product build',
