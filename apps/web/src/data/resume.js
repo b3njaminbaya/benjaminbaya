@@ -3,7 +3,7 @@
 
 export const RESUME = {
   profile:
-    'Software engineer and founder with a chemical engineering background. I help businesses build, automate and grow with technology, from web and mobile applications to AI automation and digital marketing.',
+    'Software engineer and founder with a chemical engineering background. I help organisations build, automate and grow with technology, from web and mobile applications to AI automation and digital marketing.',
 
   experience: [
     {
@@ -47,9 +47,8 @@ export const RESUME = {
 
   businessProjects: [
     { name: 'Becof Organic Chemicals', to: '/work/becof-organic-chemicals', text: 'co-founded the company and built its commerce platform with M-Pesa payments and distributor portals.' },
-    { name: 'Esteric Kitchens & Interior Designs', to: '/work/esteric-kitchens', text: 'marketing website and internal CRM.' },
-    { name: 'Melamart Enterprises', to: '/work/melamart-enterprises', text: 'website and equipment-hire management system.' },
-    { name: 'Morara Home Furniture', href: 'https://www.morarahomefurniture.com', text: 'online furniture store (co-developed).' },
+    { name: 'Esteric Kitchens & Interior Designs', href: 'https://esteric-web.vercel.app', text: 'marketing website and internal CRM.' },
+    { name: 'Morara Home Furniture', href: 'https://www.morarahomefurniture.com', text: 'online furniture store: redesigned the storefront and implemented SEO.' },
   ],
 
   personalProjects: [

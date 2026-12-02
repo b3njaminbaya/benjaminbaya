@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { CheckCircle, AlertCircle, Mail, MessageCircle } from 'lucide-react';
-import { PERSON, CONSULTATION, WHATSAPP_LINK, QUOTE_LINK } from '../../data/site';
+import { CheckCircle, AlertCircle, MessageCircle } from 'lucide-react';
+import { PERSON, WHATSAPP_LINK, QUOTE_LINK } from '../../data/site';
 import Container from '../ui/Container';
 import BookingButton from '../ui/BookingButton';
 
@@ -162,10 +162,10 @@ const Contact = () => (
       <div className="reveal lg:col-span-5">
         <p className="eyebrow mb-4 text-white/60">Let’s work together</p>
         <h2 id="contact-title" className="text-3xl font-bold leading-[1.14] tracking-tight sm:text-4xl lg:text-5xl">
-          Have a business challenge you’d like to solve with technology?
+          Have a challenge you’d like to solve with technology?
         </h2>
         <p className="mt-6 text-lg leading-relaxed text-white/70">
-          Let’s talk about it. The first conversation is about your business and the problem, not about selling you
+          Let’s talk about it. The first conversation is about your organisation and the problem, not about selling you
           a particular service. If technology isn’t the answer, I’ll tell you.
         </p>
 
@@ -175,46 +175,20 @@ const Contact = () => (
             <MessageCircle size={17} aria-hidden="true" /> WhatsApp
           </a>
         </div>
-        <p className="mt-4 text-sm text-white/50">Consultations are scheduled through Teevexa’s booking calendar.</p>
-        <p className="mt-3 text-sm text-white/70">
+        <p className="mt-4 text-sm text-white/70">
           Know what you need?{' '}
           <a href={QUOTE_LINK} target="_blank" rel="noopener" className="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">
             Request a quote
             <span className="sr-only"> (opens the quote request in a new tab)</span>
-          </a>{' '}
-          and get a tailored quote within 24 hours.
+          </a>
+          .
         </p>
-
-        {/* The consultation offer — facts mirror teevexa.com/book-consultation */}
-        <div className="mt-10 rounded-2xl border border-white/10 bg-white/[0.03] p-6">
-          <h3 className="text-lg font-bold tracking-tight">The business technology consultation</h3>
-          <dl className="mt-4 grid grid-cols-2 gap-x-6 gap-y-3 text-sm">
-            {[
-              ['Cost', `${CONSULTATION.price}, no commitment`],
-              ['Length', CONSULTATION.length],
-              ['Where', CONSULTATION.format],
-              ['When', CONSULTATION.availability],
-            ].map(([k, v]) => (
-              <div key={k}>
-                <dt className="font-mono text-[0.65rem] uppercase tracking-[0.14em] text-white/45">{k}</dt>
-                <dd className="mt-0.5 font-medium text-white/90">{v}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-
-        <a
-          href={`mailto:${PERSON.email}`}
-          className="mt-10 inline-flex items-center gap-2 text-white/80 underline decoration-white/30 underline-offset-4 hover:decoration-white"
-        >
-          <Mail size={16} aria-hidden="true" /> {PERSON.email}
-        </a>
       </div>
 
       <div className="reveal lg:col-span-7" style={{ '--reveal-delay': '100ms' }}>
         <div className="rounded-3xl bg-surface p-6 text-ink sm:p-10">
           <h3 id="form-title" className="text-xl font-bold tracking-tight">Prefer to write it down?</h3>
-          <p className="mb-8 mt-1 text-sm text-muted">Tell me what’s happening in your business and I’ll reply by email.</p>
+          <p className="mb-8 mt-1 text-sm text-muted">Tell me what’s happening in your organisation and I’ll reply by email.</p>
           <ContactForm />
         </div>
       </div>

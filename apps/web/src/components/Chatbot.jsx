@@ -4,8 +4,8 @@ import { Send, X, MessageSquareText } from 'lucide-react';
 const API_BASE = import.meta.env.VITE_API_URL || 'https://portfolio-server-kbti.onrender.com';
 
 const QUICK_REPLIES = [
-  { label: 'What do you do?', prompt: 'What do you help businesses with?' },
-  { label: 'Can you help my business?', prompt: 'I have a business problem but I am not sure what technology I need. Can you help?' },
+  { label: 'What do you do?', prompt: 'What kinds of organisations do you help, and with what?' },
+  { label: 'Can you help my organisation?', prompt: 'I have a problem in my organisation but I am not sure what technology I need. Can you help?' },
   { label: 'Show me your work', prompt: 'Tell me about your most relevant projects.' },
   { label: 'Book a consultation', prompt: 'How do I book a consultation?' },
 ];
@@ -198,7 +198,7 @@ const Chatbot = () => {
               <div className="px-1 pt-2">
                 <p className="font-semibold">Hi, I’m Benjamin’s assistant.</p>
                 <p className="mt-1 text-muted">
-                  Ask what he does, whether he can help with a problem in your business, or about past projects.
+                  Ask what he does, whether he can help with a problem in your organisation, or about past projects.
                 </p>
               </div>
             )}

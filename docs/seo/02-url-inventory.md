@@ -14,16 +14,12 @@ Character counts are after this work. Word counts are visible text in the raw HT
 | `/work/becof-organic-chemicals` | Case study (business project) | 60 | 146 | 1 | 432 | CreativeWork, BreadcrumbList, Person, Organization | Becof platform; e-commerce with M-Pesa |
 | `/work/buzlin` | Case study (employer product) | 59 | 139 | 1 | 494 | same | Buzlin; marketplace modernisation |
 | `/work/buzryde` | Case study (employer product) | 57 | 128 | 1 | 422 | same | BuzRyde; ride-hailing apps |
-| `/work/artisticbuz` | Case study (employer product) | 59 | 136 | 1 | – | same | ArtisticBuz; hair transplant cost estimator and clinic referrals |
-| `/work/esteric-kitchens` | Case study (client) | 59 | 128 | 1 | 376 | same | Website and CRM for interior design |
-| `/work/melamart-enterprises` | Case study (client) | 59 | 127 | 1 | 340 | same | Website and hire management system |
 | `/work/teevexa-trace` | Case study (Teevexa product) | 60 | 141 | 1 | 503 | same | "Teevexa Trace"; supply chain traceability |
 | `/work/teedesk` | Case study (Teevexa product) | 56 | 146 | 1 | 456 | same | "TeeDesk"; open-source AI customer support |
-| `/work/teevexa-platform` | Case study (Teevexa product) | 55 | 101 | 1 | 420 | same | Teevexa client portal and CRM |
 | `/work/tafsiri-ai` | Case study (personal build) | 60 | 133 | 1 | 353 | same | "Tafsiri AI"; Swahili/Somali translation |
 | `/resume` | Resume | 56 | 126 | 1 | 635 | Person, Organization | "Benjamin Baya resume / CV" |
 
-All 12 pages (ArtisticBuz added after the first audit):
+All 8 pages (ArtisticBuz, Esteric Kitchens, Melamart and the Teevexa platform case studies were removed on 2 December 2026):
 - **Status:** return 200 live.
 - **Canonical:** self-referencing, with no trailing slash (except `/`).
 - **Robots:** `index, follow, max-image-preview:large`.
@@ -71,4 +67,4 @@ Not on this domain: `portfolio-server-kbti.onrender.com` (chatbot API; JSON only
 
 - **`/work/teevexa-trace` and `/work/teedesk`:** a dedicated social image (they share the default). Needs design work.
 - **All case studies:** add an `updated` date when a case study is materially revised, so the sitemap can report a real `lastmod`.
-- **`/work/melamart-enterprises` and `/work/tafsiri-ai`** are the thinnest (about 340–350 words). Expand only with real facts, such as measured results, if they become available.
+- **`/work/tafsiri-ai`** is the thinnest (about 350 words). Expand only with real facts, such as measured results, if they become available.

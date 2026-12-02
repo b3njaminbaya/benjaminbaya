@@ -7,7 +7,7 @@ const DEFAULT_OG = `${SITE_URL}/og-image.png`;
 
 const HOME_TITLE = 'Benjamin Baya | Software Engineer & Technology Consultant';
 const HOME_DESCRIPTION =
-  'Benjamin Baya helps businesses build, automate and grow with technology: websites, apps, business systems, AI automation and SEO. Based in Nairobi, Kenya.';
+  'Benjamin Baya helps businesses, NGOs and public institutions build, automate and grow with technology: websites, apps, systems and AI automation, from Nairobi.';
 
 const PERSON_ID = `${SITE_URL}/#person`;
 const SERVICE_ID = `${SITE_URL}/#service`;
@@ -68,7 +68,7 @@ const teevexaSchema = () => ({
 const serviceSchema = () => ({
   '@type': 'ProfessionalService',
   '@id': SERVICE_ID,
-  name: `${PERSON.name} - Business Technology Consulting & Software Development`,
+  name: `${PERSON.name} - Technology Consulting & Software Development`,
   url: SITE_URL,
   image: DEFAULT_OG,
   description: HOME_DESCRIPTION,
@@ -247,7 +247,7 @@ export function renderLlmsTxt() {
   const lines = [
     `# ${PERSON.name}`,
     '',
-    `> ${PERSON.name} is a software engineer and business technology consultant in ${PERSON.location}. He helps businesses build, automate and grow with technology. He is Head of Engineering at Buzlin Holdings Inc and the founder and lead software engineer of ${TEEVEXA.name}, through which larger projects are delivered.`,
+    `> ${PERSON.name} is a software engineer and technology consultant in ${PERSON.location}. He helps businesses, NGOs and public institutions build, automate and grow with technology. He is Head of Engineering at Buzlin Holdings Inc and the founder and lead software engineer of ${TEEVEXA.name}, through which larger projects are delivered.`,
     '',
     '## Services',
     '',

@@ -1,4 +1,5 @@
 import Hero from '../components/home/Hero';
+import Audiences from '../components/home/Audiences';
 import Problems from '../components/home/Problems';
 import Services from '../components/home/Services';
 import Work from '../components/home/Work';
@@ -14,6 +15,7 @@ import Contact from '../components/home/Contact';
 const Home = () => (
   <>
     <Hero />
+    <Audiences />
     <Problems />
     <Services />
     <Work />

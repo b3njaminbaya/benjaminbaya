@@ -6,7 +6,7 @@
 
 # benjaminbaya.com
 
-**The personal site of Benjamin Baya, Software Engineer & Business Technology Consultant.**
+**The personal site of Benjamin Baya, Software Engineer & Technology Consultant.**
 <br />
 I help businesses build, automate and grow with technology.
 
@@ -192,7 +192,7 @@ Both apps deploy automatically when `main` is updated.
 
 ## Contact
 
-**Benjamin Baya**, Software Engineer & Business Technology Consultant, Nairobi, Kenya
+**Benjamin Baya**, Software Engineer & Technology Consultant, Nairobi, Kenya
 
 | | |
 |---|---|

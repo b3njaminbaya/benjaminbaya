@@ -105,7 +105,7 @@
   "route": "/resume",
   "title": "Benjamin Baya Resume | Software Engineer, Nairobi, Kenya",
   "titleLen": 56,
-  "desc": "Resume of Benjamin Baya, Software Engineer & Business Technology Consultant based in Nairobi, Kenya. View or download the PDF.",
+  "desc": "Resume of Benjamin Baya, Software Engineer & Technology Consultant based in Nairobi, Kenya. View or download the PDF.",
   "descLen": 126,
   "canon": "https://benjaminbaya.com/resume",
   "robots": "index, follow, max-image-preview:large",
@@ -182,46 +182,6 @@
   "indexable": true
  },
  {
-  "route": "/work/esteric-kitchens",
-  "title": "Esteric Kitchens Website and CRM Case Study | Benjamin Baya",
-  "titleLen": 59,
-  "desc": "A public site that turns visitors into quote requests, and an internal CRM that tracks every lead through to a finished project.",
-  "descLen": 128,
-  "canon": "https://benjaminbaya.com/work/esteric-kitchens",
-  "robots": "index, follow, max-image-preview:large",
-  "h1": [
-   "A marketing website and CRM for a kitchen and interior design company"
-  ],
-  "words": 376,
-  "imgs": 1,
-  "ld": [
-   "CreativeWork+BreadcrumbList+Person"
-  ],
-  "internalLinks": 19,
-  "ogImage": "https://benjaminbaya.com/images/work/esteric-1600.webp",
-  "indexable": true
- },
- {
-  "route": "/work/melamart-enterprises",
-  "title": "Melamart Website and Hire Management System | Benjamin Baya",
-  "titleLen": 59,
-  "desc": "A lead-focused website for two branches, and a secured, redesigned admin system for equipment hire, orders and overdue returns.",
-  "descLen": 127,
-  "canon": "https://benjaminbaya.com/work/melamart-enterprises",
-  "robots": "index, follow, max-image-preview:large",
-  "h1": [
-   "Website and hire-management system for a scaffolding company"
-  ],
-  "words": 340,
-  "imgs": 1,
-  "ld": [
-   "CreativeWork+BreadcrumbList+Person"
-  ],
-  "internalLinks": 19,
-  "ogImage": "https://benjaminbaya.com/images/work/melamart-1600.webp",
-  "indexable": true
- },
- {
   "route": "/work/tafsiri-ai",
   "title": "Tafsiri AI: Translation for Kenyan Languages | Benjamin Baya",
   "titleLen": 60,
@@ -259,26 +219,6 @@
   ],
   "internalLinks": 20,
   "ogImage": "https://benjaminbaya.com/og-image.png",
-  "indexable": true
- },
- {
-  "route": "/work/teevexa-platform",
-  "title": "Teevexa Platform: Client Portal and CRM | Benjamin Baya",
-  "titleLen": 55,
-  "desc": "The website, quote funnel, consultation booking, client portal and internal CRM that Teevexa runs on.",
-  "descLen": 101,
-  "canon": "https://benjaminbaya.com/work/teevexa-platform",
-  "robots": "index, follow, max-image-preview:large",
-  "h1": [
-   "The Teevexa platform - one system to win and deliver client work"
-  ],
-  "words": 420,
-  "imgs": 1,
-  "ld": [
-   "CreativeWork+BreadcrumbList+Person"
-  ],
-  "internalLinks": 20,
-  "ogImage": "https://benjaminbaya.com/images/work/teevexa-platform-1600.webp",
   "indexable": true
  },
  {

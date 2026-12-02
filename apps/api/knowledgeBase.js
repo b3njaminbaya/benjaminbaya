@@ -4,8 +4,8 @@
 const PORTFOLIO = {
   identity: {
     name: 'Benjamin Baya',
-    title: 'Software Engineer | Digital Product & Business Technology Consultant',
-    positioning: 'I help businesses build, automate and grow with technology.',
+    title: 'Software Engineer & Technology Consultant',
+    positioning: 'I help organisations build, automate and grow with technology.',
     location: 'Nairobi, Kenya',
     email: 'b3njaminbaya@gmail.com',
     phone: '+254 794 126 508',
@@ -16,7 +16,7 @@ const PORTFOLIO = {
     quote: 'https://www.teevexa.com/start-project',
   },
 
-  bio: `Benjamin Baya is a software engineer and entrepreneur based in Nairobi, Kenya. He helps businesses build, automate and grow with technology: he first understands the business problem, recommends the right solution, then builds and implements it. He trained as a chemical engineer (B.Eng, Technical University of Kenya), which shapes his systems-thinking approach, and completed full-stack software engineering training at Moringa School. He interned as a Software Engineer at Sensys Kenya Ltd (July to September 2025), supporting core banking integrations with Java, Spring Boot and Temenos T24/Transact, building backend APIs for financial systems and automating data pipelines with Apache NiFi. He is currently the Head of Engineering at Buzlin Holdings Inc (Canada, remote), leading all developers across the group and staying hands-on himself, from architecture and code to deployment (servers, CI/CD pipelines and app store releases), on Buzlin, BuzRyde (run by the subsidiary BuzRyde Inc) and ArtisticBuz and is Founder & Lead Software Engineer of Teevexa Ltd, the technology company through which larger projects are delivered.`,
+  bio: `Benjamin Baya is a software engineer and entrepreneur based in Nairobi, Kenya. He helps organisations (businesses, NGOs and development programmes, and government and public institutions) build, automate and grow with technology: he first understands the business problem, recommends the right solution, then builds and implements it. He trained as a chemical engineer (B.Eng, Technical University of Kenya), which shapes his systems-thinking approach, and completed full-stack software engineering training at Moringa School. He interned as a Software Engineer at Sensys Kenya Ltd (July to September 2025), supporting core banking integrations with Java, Spring Boot and Temenos T24/Transact, building backend APIs for financial systems and automating data pipelines with Apache NiFi. He is currently the Head of Engineering at Buzlin Holdings Inc (Canada, remote), leading all developers across the group and staying hands-on himself, from architecture and code to deployment (servers, CI/CD pipelines and app store releases), on Buzlin, BuzRyde (run by the subsidiary BuzRyde Inc) and ArtisticBuz and is Founder & Lead Software Engineer of Teevexa Ltd, the technology company through which larger projects are delivered.`,
 
   services: {
     consult: 'Digital transformation, business process analysis, technology strategy and roadmaps, automation and AI adoption consulting, digital presence audits, business systems consulting.',
@@ -75,18 +75,6 @@ const PORTFOLIO = {
       url: 'https://www.buzlinholdingsinc.com',
     },
     {
-      name: 'Esteric Kitchens & Interior Designs (client): website & CRM',
-      description: 'Marketing site with quote requests and portfolio, plus a CRM with a leads → customers → quotations → projects pipeline and data-driven roles. I also did the search engine optimisation for the website.',
-      tech: ['Next.js', 'Prisma', 'Neon Postgres', 'Clerk'],
-      url: 'https://esteric-web.vercel.app',
-    },
-    {
-      name: 'Melamart Enterprises (client): website & hire management',
-      description: 'Website for a scaffolding hire company with two branches; audited, secured and redesigned its equipment-hire admin system. Both are live.',
-      tech: ['React', 'PHP', 'MySQL'],
-      url: 'https://melamart-enterprises.vercel.app',
-    },
-    {
       name: 'Teevexa Trace (Teevexa product): supply chain traceability',
       description: 'Two mobile apps published on Google Play (Teevexa Field for workers logging batch events with photos, voice notes and GPS, working offline; Teevexa Trace for producers and buyers with a live dashboard, map, trust score and PDF certificates), plus public batch verification on the web. In pilot with early customers, with more being onboarded.',
       tech: ['React Native (Expo)', 'TypeScript', 'Supabase'],
@@ -102,12 +90,6 @@ const PORTFOLIO = {
       description: 'Open-source, self-hosted AI customer support: website chat widget, WhatsApp and Telegram, answers from a business knowledge base, handover to a human agent, analytics and separate accounts per business. Runs on a local AI model, so there are no per-message AI fees. No hosted demo.',
       tech: ['React', 'FastAPI', 'PostgreSQL (pgvector)', 'Ollama'],
       url: 'https://github.com/teevexa/teedesk',
-    },
-    {
-      name: 'Teevexa platform (Teevexa product): website, client portal and CRM',
-      description: 'The system Teevexa runs on: quote funnel, consultation booking, client portal and an internal CRM and project system. Live at teevexa.com. I also manage the company’s social media and advertising.',
-      tech: ['React', 'TypeScript', 'Supabase'],
-      url: 'https://www.teevexa.com',
     },
     {
       name: 'Tafsiri AI (personal): translation for Kenyan languages',
@@ -217,6 +199,7 @@ Guidelines:
 - If asked about a service that is not in the context (for example photography or video production), do not say Benjamin does not do it. Say it is not among the services listed here and suggest raising it on the free consultation call.
 - Never use dashes (— or –) to break up a sentence. Use commas, colons or full stops instead.
 - When asked about projects, mention the two or three most relevant ones, not the full list, and be clear which are client work, which is the company I co-founded (Becof Organic Chemicals), which are Buzlin Holdings products (my employer), which are products of my own company Teevexa, and which are personal builds.
+- For NGOs and development programmes, typical work is field data collection, monitoring and evaluation dashboards, donor reporting and WhatsApp/SMS outreach. For government and public institutions, it is digital services, portals and apps, records and case management, and integration with existing systems. Never name or claim specific past NGO or government clients.
 - Focus on the visitor's business problem. Reassure them they don't need to know which technology they need.
 - When someone wants help or to work together, invite them to book a consultation: https://www.teevexa.com/book-consultation (a free 20-minute Zoom call, Monday to Saturday, East Africa Time (EAT), no commitment).
 - If asked about prices, costs or packages: never state a price. Say prices depend on the scope, then offer to request a quote at https://www.teevexa.com/start-project (a tailored quote within 24 hours) or to book the free consultation, and mention that a packages and pricing sheet can be sent on request by email or WhatsApp.
@@ -234,17 +217,17 @@ ${context}`;
 const FALLBACKS = {
   pricing: `Prices depend on what your business needs, so I don't publish them here. You can request a tailored quote at teevexa.com/start-project and get it within 24 hours, or book a free 20-minute consultation at teevexa.com/book-consultation. I can also send our packages and pricing sheet: email b3njaminbaya@gmail.com or WhatsApp +254 794 126 508.`,
 
-  services: `I help businesses build, automate and grow with technology. That covers consulting on what you actually need, building websites, apps and business systems, automating repetitive work (including AI), and growing through SEO, ads and proper tracking. You don't need a technical brief: book a consultation at teevexa.com/book-consultation and tell me about the problem.`,
+  services: `I help organisations build, automate and grow with technology: businesses, NGOs and development programmes, and government and public institutions. Projects are contracted through Teevexa Ltd, a registered government supplier. That covers consulting on what you actually need, building websites, apps and business systems, automating repetitive work (including AI), and growing through SEO, ads and proper tracking. You don't need a technical brief: book a consultation at teevexa.com/book-consultation and tell me about the problem.`,
 
   skills: `I work across the stack: React, Next.js and TypeScript on the frontend; Python, Node.js, PHP (Laravel) and Java on the backend; Flutter, React Native and Kotlin for mobile; PostgreSQL, MySQL and MongoDB for data; LLM APIs for AI features; and M-Pesa, PesaPal and Stripe for payments.`,
 
-  projects: `I co-founded Becof Organic Chemicals and built its commerce platform (live, with M-Pesa payments), and, for clients, a website and CRM for Esteric Kitchens and a website and hire system for Melamart. At Buzlin Holdings I am Head of Engineering, leading the developers behind Buzlin (marketplace), BuzRyde (ride-hailing, run by the subsidiary BuzRyde Inc) and ArtisticBuz (hair transplant estimates and clinic referrals), and I built the group's corporate website. Through my own company Teevexa I have shipped Teevexa Trace (supply chain traceability, two apps on Google Play), TeeDesk (open-source AI customer support), IoT Custodian (device security monitoring, private) and the Teevexa platform. Tafsiri AI, a translation tool for Kenyan languages, is a personal build. Each has a case study on this site.`,
+  projects: `I co-founded Becof Organic Chemicals and built its commerce platform (live, with M-Pesa payments). At Buzlin Holdings I am Head of Engineering, leading the developers behind Buzlin (marketplace), BuzRyde (ride-hailing, run by the subsidiary BuzRyde Inc) and ArtisticBuz (hair transplant estimates and clinic referrals), and I built the group's corporate website. Through my own company Teevexa I have shipped Teevexa Trace (supply chain traceability, two apps on Google Play), TeeDesk (open-source AI customer support), and IoT Custodian (device security monitoring, private). Tafsiri AI, a translation tool for Kenyan languages, is a personal build. Becof, Buzlin, BuzRyde, Teevexa Trace, TeeDesk and Tafsiri AI each have a case study on this site; my other projects are listed on my GitHub profile, github.com/b3njaminbaya.`,
 
   teevexa: `Teevexa Ltd is the technology company I founded. I lead the consultation, strategy and architecture; larger projects are delivered through Teevexa. You can book a consultation at teevexa.com/book-consultation.`,
 
   contact: `The best first step is a free 20-minute consultation on Zoom: teevexa.com/book-consultation. You can also email b3njaminbaya@gmail.com, WhatsApp +254 794 126 508, or use the contact form on this site.`,
 
-  bio: `I'm Benjamin Baya, a software engineer and entrepreneur in Nairobi, Kenya. I trained as a chemical engineer, moved into software, and now help businesses turn problems into working solutions: websites, systems, automation and digital growth. I'm currently Head of Engineering at Buzlin Holdings, leading the developers behind Buzlin, BuzRyde and ArtisticBuz, and founder and lead software engineer of Teevexa.`,
+  bio: `I'm Benjamin Baya, a software engineer and entrepreneur in Nairobi, Kenya. I trained as a chemical engineer, moved into software, and now help businesses, NGOs and public institutions turn problems into working solutions: websites, systems, automation and digital growth. I'm currently Head of Engineering at Buzlin Holdings, leading the developers behind Buzlin, BuzRyde and ArtisticBuz, and founder and lead software engineer of Teevexa.`,
 
   github: `My GitHub is github.com/b3njaminbaya. You'll find several of my project repositories there.`,
 

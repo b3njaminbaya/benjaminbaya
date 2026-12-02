@@ -6,9 +6,9 @@ export const SITE_URL = (import.meta.env?.VITE_SITE_URL || 'https://benjaminbaya
 export const PERSON = {
   name: 'Benjamin Baya',
   fullName: 'Benjamin Mweri Baya',
-  title: 'Software Engineer | Digital Product & Business Technology Consultant',
-  shortTitle: 'Software Engineer & Business Technology Consultant',
-  positioning: 'I help businesses build, automate and grow with technology.',
+  title: 'Software Engineer & Technology Consultant',
+  shortTitle: 'Software Engineer & Technology Consultant',
+  positioning: 'I help organisations build, automate and grow with technology.',
   location: 'Nairobi, Kenya',
   email: 'b3njaminbaya@gmail.com',
   phoneDisplay: '+254 794 126 508',
@@ -44,16 +44,6 @@ export const TEEVEXA = {
   name: 'Teevexa Ltd',
   url: 'https://www.teevexa.com',
 };
-
-// Teevexa's service pages. Commercial "hire a developer" searches belong on
-// teevexa.com, so the portfolio links there instead of duplicating the pages.
-export const TEEVEXA_SERVICES = [
-  { label: 'web development', href: 'https://www.teevexa.com/services/web-development' },
-  { label: 'mobile apps', href: 'https://www.teevexa.com/services/mobile-development' },
-  { label: 'e-commerce systems', href: 'https://www.teevexa.com/services/e-commerce-systems' },
-  { label: 'business software', href: 'https://www.teevexa.com/services/enterprise-software' },
-  { label: 'AI agents', href: 'https://www.teevexa.com/services/ai-agents' },
-];
 
 export const SOCIALS = [
   { label: 'LinkedIn', href: 'https://linkedin.com/in/b3njaminbaya' },

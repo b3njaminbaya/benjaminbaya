@@ -4,25 +4,19 @@ import { PERSON } from '../../data/site';
 import { PILLARS } from '../../data/services';
 import Container from '../ui/Container';
 
-const PROOF = [
-  { k: 'Currently', v: 'Head of Engineering, Buzlin Holdings Inc' },
-  { k: 'Founder', v: 'Teevexa Ltd, a software and AI company' },
-  { k: 'Background', v: 'B.Eng Chemical Engineering · Software Engineering Certificate' },
-];
-
 const Hero = () => (
   <section aria-labelledby="hero-title" className="relative overflow-hidden">
     <Container className="grid items-center gap-12 pb-16 pt-28 sm:pt-32 lg:grid-cols-12 lg:gap-10 lg:pb-24 lg:pt-36">
       <div className="lg:col-span-7">
         <p className="eyebrow mb-6">
-          {PERSON.name} <span className="mx-1.5 text-line">/</span> Software Engineer &amp; Business Technology Consultant
+          {PERSON.name} <span className="mx-1.5 text-line">/</span> Software Engineer &amp; Technology Consultant
         </p>
 
         <h1
           id="hero-title"
           className="text-[2.6rem] font-bold leading-[1.02] tracking-tightest text-ink sm:text-6xl lg:text-[4.25rem]"
         >
-          I help businesses <span className="text-accent">build</span>, <span className="text-accent">automate</span>{' '}
+          I help organisations <span className="text-accent">build</span>, <span className="text-accent">automate</span>{' '}
           and <span className="text-accent">grow</span> with technology.
         </h1>
 
@@ -41,7 +35,7 @@ const Hero = () => (
           </Link>
         </div>
         <p className="mt-5 text-sm text-muted">
-          The first conversation is a free 20-minute call about your business problem. No technical brief needed.
+          The first conversation is a free 20-minute call about the problem you want to solve. No technical brief needed.
         </p>
       </div>
 
@@ -60,7 +54,7 @@ const Hero = () => (
             sizes="(min-width: 1024px) 40vw, (min-width: 640px) 448px, 90vw"
             width="1080"
             height="1122"
-            alt="Portrait of Benjamin Baya, software engineer and business technology consultant"
+            alt="Portrait of Benjamin Baya, software engineer and technology consultant"
             fetchPriority="high"
             decoding="async"
             className="absolute bottom-0 left-0 w-full"
@@ -80,18 +74,6 @@ const Hero = () => (
           </div>
         </div>
       </div>
-    </Container>
-
-    {/* Proof strip */}
-    <Container>
-      <dl className="grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-3">
-        {PROOF.map(({ k, v }) => (
-          <div key={k} className="bg-paper p-5">
-            <dt className="eyebrow mb-1.5">{k}</dt>
-            <dd className="text-sm font-medium leading-snug text-ink">{v}</dd>
-          </div>
-        ))}
-      </dl>
     </Container>
   </section>
 );

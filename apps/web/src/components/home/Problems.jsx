@@ -7,9 +7,9 @@ const Problems = () => (
     <Container className="grid gap-12 lg:grid-cols-12 lg:gap-16">
       <div className="lg:col-span-5">
         <div className="reveal lg:sticky lg:top-28">
-          <p className="eyebrow mb-4">For business owners</p>
+          <p className="eyebrow mb-4">For leaders and teams</p>
           <h2 id="problems-title" className="text-3xl font-bold leading-[1.14] tracking-tight sm:text-4xl lg:text-[2.75rem]">
-            Have a business problem that technology could solve?
+            Have a problem that technology could solve?
           </h2>
           <p className="mt-5 max-w-prose text-lg leading-relaxed text-muted">
             You don’t need to know the technical solution before you get in touch. Most good projects start with
@@ -33,7 +33,7 @@ const Problems = () => (
         </div>
       </div>
 
-      <ul className="lg:col-span-7" aria-label="Common business problems">
+      <ul className="lg:col-span-7" aria-label="Common problems">
         {PROBLEMS.map((p, i) => (
           <li
             key={p.text}

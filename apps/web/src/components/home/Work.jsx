@@ -8,7 +8,6 @@ import WorkVisual from '../work/WorkVisual';
 const realWorld = CASE_STUDIES.filter((c) => ['business', 'client', 'employer'].includes(c.kind));
 const teevexa = CASE_STUDIES.filter((c) => c.kind === 'teevexa');
 const featured = realWorld.slice(0, 3);
-const moreRealWorld = realWorld.slice(3);
 const personal = CASE_STUDIES.filter((c) => c.kind === 'personal');
 
 const Tag = ({ children }) => (
@@ -57,30 +56,6 @@ const FeaturedCard = ({ study }) => (
   </article>
 );
 
-const CompactCard = ({ study, index }) => (
-  <article
-    className="reveal group relative flex flex-col overflow-hidden rounded-2xl border border-line bg-surface"
-    style={{ '--reveal-delay': `${index * 70}ms` }}
-  >
-    <WorkVisual study={study} sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw" className="border-b" />
-    <div className="flex flex-1 flex-col p-6">
-      <div className="flex flex-wrap items-center gap-2">
-        <p className="eyebrow">{study.label}</p>
-      </div>
-      <h4 className="mt-3 text-lg font-bold leading-snug tracking-tight">{study.title}</h4>
-      <p className="mt-2 text-sm leading-relaxed text-muted">{study.summary}</p>
-      <Link
-        to={`/work/${study.slug}`}
-        className="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-semibold text-accent after:absolute after:inset-0 after:content-['']"
-      >
-        Case study
-        <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" aria-hidden="true" />
-        <span className="sr-only">: {study.shortName}</span>
-      </Link>
-    </div>
-  </article>
-);
-
 const Work = () => (
   <section id="work" aria-labelledby="work-title" className="py-24 lg:py-32">
     <Container>
@@ -88,7 +63,6 @@ const Work = () => (
         id="work-title"
         eyebrow="Selected work"
         title="Problems solved, not just things built."
-        intro="Business systems, products I engineer at Buzlin Holdings, products shipped by my own company Teevexa, and one personal build, each written up as the problem, what I built, my role, the technology and what changed. Where an outcome hasn’t been measured, I say so."
       />
 
       <h3 className="eyebrow mb-6 mt-16 flex items-center gap-3">
@@ -100,37 +74,15 @@ const Work = () => (
           <FeaturedCard key={s.slug} study={s} />
         ))}
       </div>
-      <div className={`mt-6 grid gap-6 sm:grid-cols-2 ${moreRealWorld.length % 3 === 0 ? 'lg:grid-cols-3' : ''}`}>
-        {moreRealWorld.map((s, i) => (
-          <CompactCard key={s.slug} study={s} index={i} />
-        ))}
-      </div>
-      <p className="reveal mt-6 text-sm leading-relaxed text-muted">
-        <span className="font-semibold text-ink">Also built at Buzlin Holdings:</span> the group’s bilingual corporate
-        website,{' '}
-        <a href="https://www.buzlinholdingsinc.com" target="_blank" rel="noopener" className="link-underline font-semibold text-ink">
-          buzlinholdingsinc.com
-        </a>
-        , with its own content, careers and newsletter system.
-      </p>
-
       <h3 className="eyebrow mb-6 mt-20 flex items-center gap-3">
         <span className="h-px w-8 bg-line" aria-hidden="true" />
         Teevexa products
       </h3>
       <div className="grid gap-6">
-        <FeaturedCard study={teevexa[0]} />
-      </div>
-      <div className={`mt-6 grid gap-6 sm:grid-cols-2 ${(teevexa.length - 1) % 3 === 0 ? 'lg:grid-cols-3' : ''}`}>
-        {teevexa.slice(1).map((s, i) => (
-          <CompactCard key={s.slug} study={s} index={i} />
+        {teevexa.map((s) => (
+          <FeaturedCard key={s.slug} study={s} />
         ))}
       </div>
-      <p className="reveal mt-6 text-sm leading-relaxed text-muted">
-        <span className="font-semibold text-ink">Also built at Teevexa:</span> IoT Custodian, a private device security
-        monitoring platform with machine-learning anomaly detection, automatic incident management and vulnerability checks.
-      </p>
-
       <h3 className="eyebrow mb-6 mt-20 flex items-center gap-3">
         <span className="h-px w-8 bg-line" aria-hidden="true" />
         Personal build

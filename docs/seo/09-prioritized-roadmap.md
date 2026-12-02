@@ -28,7 +28,7 @@ Resolved on 28 October 2026:
 - **FAQ:** not wanted anywhere on the site.
 - **Results:** internal; case studies keep saying figures aren't published.
 - **Project dates:** added as a `period` on every case study, taken from Benjamin's own commits in each repository and confirmed by him (deployed 28 October 2026).
-- **Removed case studies** (Nyuzi, Ordo, CyberGuard AI, Morara Home Furniture, Precious Furniture Kenya): they will not return, so their redirects were deleted and the old URLs now return 404, which removes them from search results. The projects stay on GitHub.
+- **Removed case studies** (Nyuzi, Ordo, CyberGuard AI, Morara Home Furniture, Precious Furniture Kenya; on 2 December 2026 also ArtisticBuz, Esteric Kitchens, Melamart and the Teevexa platform, to keep six case studies): they will not return, so their redirects were deleted and the old URLs now return 404, which removes them from search results. The projects stay on GitHub.
 - **Production checks after deploy:** new titles, `index.html` redirects, PDF headers, `llms.txt` and IndexNow key verified live; IndexNow submission accepted (HTTP 202).
 
 ## Short term

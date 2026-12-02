@@ -119,7 +119,7 @@ const CaseStudy = () => {
         <Container className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
             <h2 id="cs-cta" className="text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
-              Facing a similar problem in your business?
+              Facing a similar problem in your organisation?
             </h2>
             <p className="mt-4 text-lg text-white/70">Start with a conversation about the problem. We’ll work out the right solution together.</p>
           </div>

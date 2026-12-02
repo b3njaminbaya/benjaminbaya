@@ -23,7 +23,7 @@ export const PILLARS = [
     id: 'build',
     number: '02',
     name: 'Build',
-    tagline: 'Websites, applications and systems that your business actually runs on.',
+    tagline: 'Websites, applications and systems that your organisation actually runs on.',
     what: 'Websites, web and mobile applications, e-commerce, SaaS and custom business systems.',
     who: 'Businesses that need to sell online, serve customers digitally or replace spreadsheets with a proper system.',
     problem: 'Operations scattered across tools and paperwork, customers who can’t transact easily, and ideas that stay ideas.',
@@ -86,12 +86,28 @@ export const PILLARS = [
   },
 ];
 
-// "Have a business problem?" — each maps to the pillar that usually answers it.
+// Who I work with (home page). One line each: say what they get, not everything.
+export const AUDIENCES = [
+  {
+    name: 'Businesses',
+    text: 'Websites, web and mobile apps, e-commerce and custom systems, plus the automation and marketing that make them pay off.',
+  },
+  {
+    name: 'NGOs & development programmes',
+    text: 'Field data collection, monitoring and evaluation dashboards, donor reporting, and outreach on WhatsApp and SMS.',
+  },
+  {
+    name: 'Government & public institutions',
+    text: 'Digital services, portals and apps, records and case management, and integration with the systems already in place.',
+  },
+];
+
+// "Have a problem technology could solve?" — each maps to the pillar that usually answers it.
 export const PROBLEMS = [
-  { text: 'Your business still runs on spreadsheets and manual processes.', pillar: 'Automate' },
+  { text: 'Your organisation still runs on spreadsheets and manual processes.', pillar: 'Automate' },
   { text: 'Customers can’t easily find you online.', pillar: 'Grow' },
   { text: 'Your website looks fine but isn’t generating leads.', pillar: 'Grow' },
-  { text: 'You need a custom system for how your business actually works.', pillar: 'Build' },
+  { text: 'You need a custom system for how your organisation actually works.', pillar: 'Build' },
   { text: 'Your team spends too much time on repetitive work.', pillar: 'Automate' },
   { text: 'You want to use AI but don’t know where to start.', pillar: 'Consult' },
   { text: 'Your digital marketing isn’t producing measurable results.', pillar: 'Grow' },
@@ -102,7 +118,7 @@ export const PROCESS = [
   {
     step: '01',
     title: 'Understand the problem',
-    body: 'A conversation about your business: how it works today, where it’s stuck, and what a good outcome looks like. No technical brief required.',
+    body: 'A conversation about your organisation: how it works today, where it’s stuck, and what a good outcome looks like. No technical brief required.',
   },
   {
     step: '02',

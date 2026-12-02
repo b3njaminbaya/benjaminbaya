@@ -2,15 +2,6 @@ import { ArrowRight } from 'lucide-react';
 import { PILLARS } from '../../data/services';
 import Container from '../ui/Container';
 import SectionHeading from '../ui/SectionHeading';
-import BookingButton from '../ui/BookingButton';
-import { QUOTE_LINK, TEEVEXA_SERVICES } from '../../data/site';
-
-const Row = ({ label, children }) => (
-  <div className="grid gap-1 border-t border-white/10 py-3.5 sm:grid-cols-[8.5rem_1fr] sm:gap-4">
-    <dt className="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-white/45 sm:pt-0.5">{label}</dt>
-    <dd className="text-[0.95rem] leading-relaxed text-white/80">{children}</dd>
-  </div>
-);
 
 const Services = () => (
   <section id="services" aria-labelledby="services-title" className="bg-night py-24 text-white lg:py-32">
@@ -20,7 +11,7 @@ const Services = () => (
         tone="dark"
         eyebrow="Services"
         title="Consult, build, automate, grow."
-        intro="Four connected capabilities that follow how businesses actually adopt technology: decide what’s worth doing, build it properly, remove the manual work, then use it to win customers."
+        intro="Four connected capabilities that follow how organisations actually adopt technology: decide what’s worth doing, build it properly, remove the manual work, then use it to reach the people you serve."
       />
 
       {/* Client journey */}
@@ -56,13 +47,7 @@ const Services = () => (
               </h3>
               <span className="font-mono text-xs text-white/40">{p.number}</span>
             </div>
-            <p className="mt-3 text-lg font-medium leading-snug text-white">{p.tagline}</p>
-
-            <dl className="mt-6">
-              <Row label="What it is">{p.what}</Row>
-              <Row label="Who it’s for">{p.who}</Row>
-              <Row label="Solves">{p.problem}</Row>
-            </dl>
+            <p className="mb-6 mt-3 text-lg font-medium leading-snug text-white">{p.tagline}</p>
 
             {p.stages ? (
               <dl className="mt-auto space-y-2 border-t border-white/10 pt-5" aria-label={`${p.name} services`}>
@@ -86,30 +71,6 @@ const Services = () => (
         ))}
       </div>
 
-      <div className="reveal mt-10 flex flex-wrap items-center gap-x-5 gap-y-3">
-        <BookingButton />
-        <p className="text-sm text-white/60">
-          A free 20-minute call about your business problem. Already know what you need?{' '}
-          <a href={QUOTE_LINK} target="_blank" rel="noopener" className="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">
-            Request a quote
-            <span className="sr-only"> (opens the quote request in a new tab)</span>
-          </a>
-          .
-        </p>
-      </div>
-
-      <p className="reveal mt-5 text-sm leading-relaxed text-white/60">
-        Larger projects are delivered through Teevexa:{' '}
-        {TEEVEXA_SERVICES.map((s, i) => (
-          <span key={s.href}>
-            <a href={s.href} target="_blank" rel="noopener" className="font-semibold text-white/85 underline decoration-white/30 underline-offset-4 hover:decoration-white">
-              {s.label}
-            </a>
-            {i < TEEVEXA_SERVICES.length - 2 ? ', ' : i === TEEVEXA_SERVICES.length - 2 ? ' and ' : '.'}
-          </span>
-        ))}
-        <span className="sr-only"> (links open teevexa.com in a new tab)</span>
-      </p>
     </Container>
   </section>
 );

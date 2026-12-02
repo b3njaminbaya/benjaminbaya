@@ -20,16 +20,13 @@ So the portfolio should **not** grow separate service landing pages. New service
 
 | Page | Primary query (hypothesis) | Related queries and entities | Intent | Notes |
 |---|---|---|---|---|
-| `/` | Benjamin Baya | software engineer Nairobi Kenya; business technology consultant Kenya; Teevexa founder; lead software engineer Buzlin | Navigational and brand | Title now leads with the name; description names services and location |
+| `/` | Benjamin Baya | software engineer Nairobi Kenya; technology consultant Kenya; Teevexa founder; lead software engineer Buzlin | Navigational and brand | Title now leads with the name; description names services and location |
 | `/resume` | Benjamin Baya resume | Benjamin Baya CV; software engineer resume Nairobi | Navigational | Title changed from "Resume - Benjamin Baya" to include role and location |
 | `/work/becof-organic-chemicals` | Becof Organic Chemicals platform | e-commerce website with M-Pesa; distributor portal; agri-biotech Kenya | Proof / informational | Entity: Becof Organic Chemicals Limited |
 | `/work/buzlin` | Buzlin marketplace | multi-vendor marketplace modernisation; Laravel Flutter marketplace; Buzlin apps | Proof | Entity: Buzlin Holdings Inc |
 | `/work/buzryde` | BuzRyde app | ride-hailing app Canada; rider and driver app admin panel | Proof | Entity: BuzRyde Inc |
-| `/work/esteric-kitchens` | Esteric Kitchens website | kitchen and interior design website; CRM for interior designers Kenya | Proof | Client |
-| `/work/melamart-enterprises` | Melamart Enterprises | scaffolding hire system; equipment hire management software | Proof | Client |
 | `/work/teevexa-trace` | Teevexa Trace | supply chain traceability app; offline field data app; batch verification | Product / informational | Also linked from Google Play listings |
 | `/work/teedesk` | TeeDesk | open-source AI customer support; self-hosted AI chatbot WhatsApp Telegram | Product / informational | GitHub repo is public |
-| `/work/teevexa-platform` | Teevexa platform | client portal and CRM; quote funnel and consultation booking | Proof | |
 | `/work/tafsiri-ai` | Tafsiri AI | Swahili translation AI; Somali English machine translation; Kenyan languages NLP | Product / informational | |
 
 ## Content gaps (ranked, nothing fabricated)

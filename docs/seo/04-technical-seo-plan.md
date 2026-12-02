@@ -14,7 +14,7 @@ Each item says what was decided and why. Status: **Done** (implemented and verif
 | Resume PDFs | `/resume.pdf`: HTTP `Link: rel="canonical"` → `/resume`. `/Benjamin_Mweri_Baya_Resume.pdf` (download copy): `X-Robots-Tag: noindex` | Done (verified on preview) |
 | Trailing slash, www, http | Already redirect with 308 | Done (pre-existing, verified live) |
 | Query parameters | Canonical tag to the clean URL; no parameter-driven pages exist | Done (pre-existing) |
-| Removed case studies | Nyuzi, Ordo, CyberGuard AI, Morara and Precious Furniture Kenya are gone for good: redirects deleted, the URLs return 404 so search engines drop them | Done |
+| Removed case studies | Nyuzi, Ordo, CyberGuard AI, Morara and Precious Furniture Kenya, and since 2 December 2026 ArtisticBuz, Esteric Kitchens, Melamart and the Teevexa platform, are gone for good: redirects deleted, the URLs return 404 so search engines drop them | Done |
 | 404 | Real 404 status, `noindex`, helpful links | Done (pre-existing) |
 
 ## Rendering
@@ -27,7 +27,7 @@ Each item says what was decided and why. Status: **Done** (implemented and verif
 
 - **Titles:** case study titles come from `seoTitle` in `src/data/caseStudies.js` (55–60 characters). The fallback for new entries is `"<shortName> Case Study | Benjamin Baya"`.
 - **Descriptions:** `seoDescription` where the summary is longer than 155 characters; otherwise the summary.
-- **Homepage title:** "Benjamin Baya | Software Engineer & Technology Consultant" (57 characters). "Business" was dropped from the title only, to fit; the page itself still says "Business Technology Consultant".
+- **Homepage title:** "Benjamin Baya | Software Engineer & Technology Consultant" (57 characters). Matches the title used across the site since December 2026 (Business was dropped when the site widened to NGOs and public institutions).
 - **Resume title:** "Benjamin Baya Resume | Software Engineer, Nairobi, Kenya" (56).
 - **Social images:** case studies use the screenshot's own alt text and declare 1600×900.
 

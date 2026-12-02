@@ -1,15 +1,7 @@
-import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import { TIMELINE } from '../../data/profile';
 import { TEEVEXA } from '../../data/site';
 import Container from '../ui/Container';
-
-const PRINCIPLES = [
-  { title: 'Problem before technology', body: 'Understand how the business works before proposing anything.' },
-  { title: 'Honest scope', body: 'Recommend the smallest thing that solves the problem, or nothing.' },
-  { title: 'Measure the outcome', body: 'Decide up front what success looks like, and track it.' },
-  { title: 'Built to be maintained', body: 'Software that’s still useful and fixable a year after launch.' },
-];
 
 const About = () => (
   <section id="about" aria-labelledby="about-title" className="py-24 lg:py-32">
@@ -32,23 +24,14 @@ const About = () => (
             I moved into software because it’s the most direct way I know to fix those bottlenecks. Today I am the
             Head of Engineering at Buzlin Holdings. I lead the developers and stay hands-on myself, from the
             architecture and the code to shipping it: servers, CI/CD pipelines and app store releases for its
-            marketplace, ride-hailing and health-tech products. I also help businesses directly with technology
+            marketplace, ride-hailing and health-tech products. I also help businesses, NGOs and public institutions directly with technology
             strategy, custom software, AI-powered automation and digital growth.
           </p>
           <p>
-            What I care about is practical value: understanding the business first, being honest about what
+            What I care about is practical value: understanding the organisation first, being honest about what
             technology will and won’t fix, and building things that keep working after launch.
           </p>
         </div>
-
-        <ul className="reveal mt-10 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
-          {PRINCIPLES.map((p) => (
-            <li key={p.title} className="bg-paper p-5">
-              <h3 className="font-bold tracking-tight">{p.title}</h3>
-              <p className="mt-1 text-sm leading-relaxed text-muted">{p.body}</p>
-            </li>
-          ))}
-        </ul>
 
         {/* Brand architecture: Benjamin = expertise & strategy, Teevexa = delivery */}
         <aside className="reveal mt-8 rounded-2xl border border-line bg-surface p-6" aria-labelledby="teevexa-title">
@@ -58,15 +41,7 @@ const About = () => (
           </h3>
           <p className="mt-2 text-[0.95rem] leading-relaxed text-muted">
             I lead the consultation, strategy and architecture personally. When a project needs a delivery team,
-            it’s implemented through Teevexa, the technology company I founded, incorporated in Kenya on 3 March 2026. Teevexa also ships its own products, including{' '}
-            <Link to="/work/teevexa-trace" className="link-underline font-semibold text-ink">
-              Teevexa Trace
-            </Link>{' '}
-            and{' '}
-            <Link to="/work/teedesk" className="link-underline font-semibold text-ink">
-              TeeDesk
-            </Link>
-            .
+            it’s implemented through Teevexa, the technology company I founded, incorporated in Kenya on 3 March 2026.
           </p>
           <a
             href={TEEVEXA.url}
