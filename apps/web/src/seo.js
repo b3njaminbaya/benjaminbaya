@@ -298,6 +298,7 @@ export function renderHeadTags(meta) {
     `<meta name="twitter:title" content="${esc(meta.title)}" />`,
     `<meta name="twitter:description" content="${esc(meta.description)}" />`,
     `<meta name="twitter:image" content="${meta.image}" />`,
+    `<meta name="twitter:image:alt" content="${esc(meta.imageAlt || `${PERSON.name} - ${PERSON.positioning}`)}" />`,
   );
   if (meta.canonical) tags.push(`<meta property="og:url" content="${meta.canonical}" />`);
   const [w, h] = meta.image === DEFAULT_OG ? [1200, 630] : [meta.imageWidth, meta.imageHeight];
